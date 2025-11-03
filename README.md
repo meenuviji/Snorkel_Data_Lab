@@ -52,20 +52,6 @@ We replicate Snorkel’s pipeline using two datasets — one containing **Fake**
 
 ---
 
-##  Technical Stack
-
-| Category | Tools / Libraries |
-|-----------|-------------------|
-| **Language** | Python 3.12 |
-| **Core Libraries** | pandas, numpy, matplotlib, seaborn |
-| **Machine Learning** | scikit-learn (Logistic Regression, TF-IDF Vectorizer) |
-| **Weak Supervision** | Snorkel 0.9.9 (Labeling, Transformation, Slicing) |
-| **Text Processing** | nltk (WordNet for synonym generation), regex |
-| **Utility** | tqdm, joblib |
-| **Visualization** | seaborn & matplotlib for result comparisons |
-
----
-
 ##  Workflow Summary
 
 1. **Data Loading & Cleaning**  
@@ -105,22 +91,6 @@ We replicate Snorkel’s pipeline using two datasets — one containing **Fake**
 | **Improvement (Δ)** | — | — | +0.52 |
 
  Significant improvement in recall for the “Real” class after augmentation.
-
----
-
-##  Project Structure
-
-├── 01_fake_news_labeling.ipynb
-├── 02_fake_news_augmentation.ipynb
-├── 03_fake_news_slicing.ipynb
-├── utils.py
-├── requirements.txt
-├── README.md
-└── data/
-├── Fake.csv
-├── True.csv
-├── weak_labeled_fake_news.csv
-└── augmented_fake_news.csv
 
 ---
 
