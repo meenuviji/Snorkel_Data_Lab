@@ -1,0 +1,11 @@
+echo "__pycache__/
+*.pyc
+.venv/
+env/
+snorkel_env/
+.ipynb_checkpoints/
+data/*.pkl
+data/*.csv
+!data/IMDB Dataset.csv
+.DS_Store
+Thumbs.db" > .gitignore
